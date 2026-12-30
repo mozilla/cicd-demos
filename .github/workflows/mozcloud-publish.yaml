@@ -27,7 +27,7 @@ jobs:
       packages: write # Only required if you're publishing to GHCR
       id-token: write
     secrets: inherit
-    uses: mozilla/deploy-actions/.github/workflows/build-and-push.yml@v6.14.0
+    uses: mozilla/deploy-actions/.github/workflows/build-and-push.yml@v6.15.1
     with:
       image_name: go-demo
       enable_github_attestations: true
